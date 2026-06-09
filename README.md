@@ -113,7 +113,7 @@ source venv/bin/activate
 Kemudian jalankan:
 
 ```bash
-python cek_domain.py
+python cek-domain.py
 ```
 
 Contoh output:
